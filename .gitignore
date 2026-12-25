@@ -1,0 +1,13 @@
+# Keep device dumps and flash logs local.
+*.bin
+!/bios.bin
+!/bios-备份.bin
+*.rom
+*.fd
+*.log
+*.tmp
+*.bak
+P142F-*/
+backup*/
+*.zip
+*.tar.*
